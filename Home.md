@@ -2,11 +2,13 @@
 
 Welcome to the Tanks wiki!
 
+You can access the server [HERE](http://52.35.211.239/). (Check it out, really. It's cool.)
+
 Tanks is a game designed to encourage learning the basics of java programming as well as providing a fun way for programmers to 'duke it out' as it were. 
 
 You can upload tanks, battle it out with other tanks, watch games, make tweaks to your tanks, and try again.
 
-Have some fun, poke around, you can find a link to our server [here](http://52.35.211.239/). 
+Have some fun, poke around, you can find a link to our server [here](http://52.35.211.239/). (but really, you should go check it out.)
 
 
 #Getting started#
