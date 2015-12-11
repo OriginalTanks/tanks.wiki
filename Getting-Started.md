@@ -3,9 +3,9 @@ So. Where to start.
 
 ##Basics##
 
-Start with your first tank, you can download a template here. 
+Start with your first tank, you can download a template [here.](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Template.java)
 
-We'll start with two basic tanks: Runner and Shooter.
+We'll start with two basic tanks: [Runner](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Runner.java) and [Shooter](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Shooter.java).
 
 For each class you must extend Tank, and include the necessary includes:
     
@@ -19,7 +19,7 @@ For each class you must extend Tank, and include the necessary includes:
     
      public class Runner extends Tank'
 
-Tank is an interface that can be downloaded Here.
+Tank is an interface that can be downloaded [here].(https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/InterfaceForDownload.java). 
 
 Your constructor must call the superConstructor:
 
@@ -99,4 +99,3 @@ We use two enums, TANK_DIR and TANK_MOVES. They are defined below:
 ##Finally##
 
 And that's all there is to it. Simple interface, endless possibilites. Feel free to create helper methods as you design your tanks. Create one to hunt down a specific tank, a 'rammer' someone to just run away. Whatever you like.
-
