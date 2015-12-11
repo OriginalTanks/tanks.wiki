@@ -24,7 +24,7 @@ For more information head over to [descriptions](https://github.com/OriginalTank
 
 ##Database##
 
-Click here to see a description of how the database works.
+Click [Here](https://github.com/OriginalTanks/tanks/wiki/Database) to see a description of how the database works.
 
 
 #Future Work#
