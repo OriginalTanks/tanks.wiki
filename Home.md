@@ -19,7 +19,7 @@ See the [Getting Started](http://52.35.211.239/#/get_started?_k=dhsh6y) page on 
 
 ##Description##
 
-For more information head over to the descriptions page.
+For more information head over to [descriptions](https://github.com/OriginalTanks/tanks/wiki/Description) page.
 
 
 ##Database##
