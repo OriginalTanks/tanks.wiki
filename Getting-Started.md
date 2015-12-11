@@ -96,5 +96,7 @@ We use two enums, TANK_DIR and TANK_MOVES. They are defined below:
     public enum TANK_DIR {
     N, E, S, W}
 
+##Finally##
 
-     
+And that's all there is to it. Simple interface, endless possibilites. Feel free to create helper methods as you design your tanks. Create one to hunt down a specific tank, a 'rammer' someone to just run away. Whatever you like.
+
