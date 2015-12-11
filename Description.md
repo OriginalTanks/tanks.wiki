@@ -1,6 +1,13 @@
 #Description#
 A basic overview of some of the features of our site, with pictures.
 
+##How it works##
+
+Our front end is written in reactjs - and our backend is written in node. Once you submit our code we pull it back, do some parsing to make sure you're not trying to destroy us and store it in the database. Once a game has four players, our Java game engine (separate from our Node web server) will pull the code for each of the tanks from the database compile it and run it dynamically in our game engine using reflection.
+
+Results are stored in the database, and when you go to watch the game the game is 'played back' for you, as it were. 
+
+Below is an overview of the website and what you can do on the different pages.
 
 ##Upload Tank##
 
