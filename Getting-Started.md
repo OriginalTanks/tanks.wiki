@@ -19,7 +19,7 @@ For each class you must extend Tank, and include the necessary includes:
     
      public class Runner extends Tank'
 
-Tank is an interface that can be downloaded [here].(https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/InterfaceForDownload.java). 
+Tank is an interface that can be downloaded [here](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/InterfaceForDownload.java). 
 
 Your constructor must call the superConstructor:
 
