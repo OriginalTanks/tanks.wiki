@@ -29,3 +29,15 @@ Click [Here](https://github.com/OriginalTanks/tanks/wiki/Database) to see a desc
 
 #Future Work#
 
+Our plans for this in the future are far reaching, including:
+
+* Changing to cartesian coordinates
+* Extending to users
+* Getting a real domain
+* Making the programming easier (add possible calls to api or make it gui programming)
+
+The possibilities are endless. If we look out a little further we can see more strategic goals:
+
+
+* Get real hosting
+* Add advertisements or additional functionality for paying users
