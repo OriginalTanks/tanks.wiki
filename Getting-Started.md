@@ -52,7 +52,17 @@ Runner's code is simple, turn right until your facing north, and move as fast as
 
 And that's all there is to it. 
 
+##Available Information to your Tank##
+
 You can access all the information about your own tank by calling any of the methods included in the abstract parent class Tanks.
+
+* getCoord()
+* getTankID()
+* getTankName()
+* getHealth()
+* GetDir()
+
+You can see code and return values below.
 
      public final Coordinate getCoord() {
         return this.coord;
@@ -73,4 +83,18 @@ You can access all the information about your own tank by calling any of the met
     public final TANK_DIR getDir() {
         return dir;
     }
+
+
+##Enums##
+
+We use two enums, TANK_DIR and TANK_MOVES. They are defined below:
+
+     public enum TANK_MOVES {
+    TURN_LEFT, TURN_RIGHT, MOVE_FORWARD, MOVE_BACKWORD, WAIT, SHOOT
+    }
+
+    public enum TANK_DIR {
+    N, E, S, W}
+
+
      
