@@ -9,7 +9,7 @@ We'll start with two basic tanks: Runner and Shooter.
 
 For each class you must extend Tank, and include the necessary includes:
     
-     'import game.board.elements.Tank;
+     import game.board.elements.Tank;
      import game.util.TANK_DIR;
      import game.util.TANK_MOVES;
      import org.bson.types.ObjectId;
@@ -52,4 +52,25 @@ Runner's code is simple, turn right until your facing north, and move as fast as
 
 And that's all there is to it. 
 
-    
+You can access all the information about your own tank by calling any of the methods included in the abstract parent class Tanks.
+
+     public final Coordinate getCoord() {
+        return this.coord;
+    }
+
+    public final ObjectId getTankID() {
+        return tankID;
+    }
+
+    public final String getTankName() {
+        return tankName;
+    }
+
+    public final int getHealth() {
+        return health;
+    }
+
+    public final TANK_DIR getDir() {
+        return dir;
+    }
+     
