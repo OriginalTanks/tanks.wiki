@@ -20,7 +20,7 @@ For more information about how to write a tank, see the [write a tank] page.
 
 Here you can see your tanks and look at the code. Pretty simple.
 
-##Join a fight## 
+##Join a fight 
 
 
 This is where you create and join games. To create a game just put a name in and it'll appear in the list. To join a game, click join and select your tank you want to enter into the game. You can have more than one of the same tank in a game. 
