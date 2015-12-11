@@ -17,7 +17,7 @@ For more information about how to write a tank, see the [write a tank] page.
 
 ##See Your Tanks##
 
-https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Your%20Tanks.png
+![](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Your%20Tanks.png)
 
 Here you can see your tanks and look at the code. Pretty simple.
 
@@ -32,7 +32,7 @@ Once you've joined a game it'll show up in your games page.
 
 ##See your games##
 
-https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Your%20Games.png
+~[](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Your%20Games.png)
 
 This is where you can see all the games you've ever been in, and watch the game once they've been run. Simply click the "Watch Fight" button to pull up the screen. You can navigate away from the game at any point, and it'll bring you back here once you're done watching. 
 
