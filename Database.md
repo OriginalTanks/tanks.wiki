@@ -10,8 +10,7 @@ Basically we have to main documents. Games and Users, you can see the schemas be
 Here is our Database Schema. 
 
 
-`
-{
+`{
     "Games": [Game];
     "Users": [User];
     "Game": {
@@ -57,6 +56,5 @@ Here is our Database Schema.
             password_hash: String,
             tanks: [TankSchema]
     };
-}
-    `
+}`
     
