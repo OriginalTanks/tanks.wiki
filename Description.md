@@ -7,6 +7,8 @@ Our front end is written in reactjs - and our backend is written in node. Once y
 
 Results are stored in the database, and when you go to watch the game the game is 'played back' for you, as it were. 
 
+![How it works](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/HowItWorks.png)
+
 Below is an overview of the website and what you can do on the different pages.
 
 ##Upload Tank##
