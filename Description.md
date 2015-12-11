@@ -1,0 +1,36 @@
+#Description#
+A basic overview of some of the features of our site, with pictures.
+
+
+##Upload Tank##
+
+
+Here you can upload a tank by either: 
+     a) Pasting code into the provided field and giving it a name 
+     b) Uploading a java file - the tank name will be the filename. 
+
+You can download your code later, but formatting isn't preserved. So we recommend that you save a copy of your tanks.
+
+For more information about how to write a tank, see the [write a tank] page.
+
+
+##See Your Tanks##
+
+
+
+Here you can see your tanks and look at the code. Pretty simple.
+
+##Join a fight## 
+
+
+This is where you create and join games. To create a game just put a name in and it'll appear in the list. To join a game, click join and select your tank you want to enter into the game. You can have more than one of the same tank in a game. 
+
+Once you've joined a game it'll show up in your games page.
+
+
+##See your games##
+
+This is where you can see all the games you've ever been in, and watch the game once they've been run. Simply click the "Watch Fight" button to pull up the screen. You can navigate away from the game at any point, and it'll bring you back here once you're done watching. 
+
+How long a game runs depends on how many moves happened before one tank lives. We have a hard cap of 1000 moves before a stalemate, but we've found that most games resolve themselves in about 50-200 moves. 
+
