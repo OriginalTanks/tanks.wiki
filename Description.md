@@ -46,3 +46,9 @@ Once you've joined a game it'll show up in your games page.
 This is where you can see all the games you've ever been in, and watch the game once they've been run. Simply click the "Watch Fight" button to pull up the screen. You can navigate away from the game at any point, and it'll bring you back here once you're done watching. 
 
 How long a game runs depends on how many moves happened before one tank lives. We have a hard cap of 1000 moves before a stalemate, but we've found that most games resolve themselves in about 50-200 moves. 
+
+##Watch a game##
+
+![](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/GameBoard.png)
+
+Clicking on a game brings up this page - the game board is pretty basic, the legend at the bottom tells which tank is which in the game. Once the game is finished it'll take you back to the watch games page. 
