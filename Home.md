@@ -13,7 +13,7 @@ Have some fun, poke around, you can find a link to our server [here](http://52.3
 
 #Getting started#
 
-See the [Getting Started](http://52.35.211.239/#/get_started?_k=dhsh6y) page on the server. Basically, you code a java class implementing a provided interface and upload your code to the server. Head on over to the arena, create or join a game. Once four tanks have joined, we'll run the tanks against each other and you can watch the results in the Your Games section. 
+See the [Getting Started](https://github.com/OriginalTanks/tanks/wiki/Getting-Started) page, but here's a quick primer. Basically, you code a java class implementing a provided interface and upload your code to the server. Head on over to the arena, create or join a game. Once four tanks have joined, we'll run the tanks against each other and you can watch the results in the Your Games section. 
 
 #More Information#
 
