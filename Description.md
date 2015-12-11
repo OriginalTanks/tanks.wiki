@@ -4,6 +4,7 @@ A basic overview of some of the features of our site, with pictures.
 
 ##Upload Tank##
 
+![](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/UploadTank.png)
 
 Here you can upload a tank by either: 
      a) Pasting code into the provided field and giving it a name 
@@ -16,12 +17,13 @@ For more information about how to write a tank, see the [write a tank] page.
 
 ##See Your Tanks##
 
-
+https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Your%20Tanks.png
 
 Here you can see your tanks and look at the code. Pretty simple.
 
 ##Join a fight 
 
+![](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Join%20a%20Fight.png)
 
 This is where you create and join games. To create a game just put a name in and it'll appear in the list. To join a game, click join and select your tank you want to enter into the game. You can have more than one of the same tank in a game. 
 
@@ -30,7 +32,8 @@ Once you've joined a game it'll show up in your games page.
 
 ##See your games##
 
+https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/Your%20Games.png
+
 This is where you can see all the games you've ever been in, and watch the game once they've been run. Simply click the "Watch Fight" button to pull up the screen. You can navigate away from the game at any point, and it'll bring you back here once you're done watching. 
 
 How long a game runs depends on how many moves happened before one tank lives. We have a hard cap of 1000 moves before a stalemate, but we've found that most games resolve themselves in about 50-200 moves. 
-
