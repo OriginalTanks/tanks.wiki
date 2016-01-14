@@ -1,6 +1,6 @@
 #Team Deliverables#
 
-Please see [team deliverables page](https://github.com/OriginalTanks/tanks/wiki/Deliverables).
+Please see the [team deliverables page](https://github.com/OriginalTanks/tanks/wiki/Deliverables).
 
 #Welcome#
 
