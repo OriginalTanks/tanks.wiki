@@ -36,7 +36,7 @@ As you can see calculateTurn must return a TANK_MOVE - which is an enum saying w
 * TURN_LEFT
 * TURN_RIGHT
 * MOVE_FORWARD
-* MOVE_BACKWORD
+* MOVE_BACKWARD
 * WAIT
 * SHOOT
 
