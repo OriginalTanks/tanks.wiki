@@ -1,3 +1,7 @@
+#Team Deliverables#
+
+Please see [team deliverables page](https://github.com/OriginalTanks/tanks/wiki/Deliverables).
+
 #Welcome#
 
 Welcome to the Tanks wiki!
