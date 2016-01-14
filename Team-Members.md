@@ -8,4 +8,4 @@
 * Jaryn Seidl
 * Sean Miller
 * Adrian Foong
-* Nathan Davis - nathand120 (at) gmail.com
+* Nathan Davis
