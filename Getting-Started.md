@@ -27,7 +27,7 @@ Your constructor must call the superConstructor:
         super(tankID, tankName, health);
     }'
 
-You can do whatever else you need to do there. The only function that must be implemented is the calculate turn. This accepts a list of tanks and a board size as parameters. From this you can see the locations of all other tanks, their directions, as well as the size of the game board (for now all boards are square.)
+You can do whatever else you need to do there. The only function that must be implemented is the calculate turn. This accepts a list of tanks and a board size as parameters. From this you can see the locations of all other live tanks, their directions, as well as the size of the game board (for now all boards are square.)
 
     'public TANK_MOVES calculateTurn(List<Tank> tanks, int size)'
 
@@ -57,6 +57,8 @@ And that's all there is to it.
 You can access all the information about your own tank by calling any of the methods included in the abstract parent class Tanks.
 
 * getCoord()
+  * getX()
+  * getY()
 * getTankID()
 * getTankName()
 * getHealth()
@@ -98,6 +100,6 @@ We use two enums, TANK_DIR and TANK_MOVES. They are defined below:
 
 ##Finally##
 
-And that's all there is to it. Simple interface, endless possibilites. Feel free to create helper methods as you design your tanks. Create one to hunt down a specific tank, a 'rammer' someone to just run away. Whatever you like.
+And that's all there is to it. Simple interface, endless possibilites. Feel free to create helper methods as you design your tanks (Class attribute variables must be transient). Create one to hunt down a specific tank, a 'rammer' someone to just run away. Whatever you like.
 
 Happy Coding. 
