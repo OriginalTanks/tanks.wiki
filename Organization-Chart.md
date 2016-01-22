@@ -1,1 +1,1 @@
-![View On Google Drive Here](https://drive.google.com/file/d/0B1icSDodwzcpTE01S09KN3Q0MUE/view?usp=sharing)
+[View on google drive here](https://drive.google.com/file/d/0B1icSDodwzcpTE01S09KN3Q0MUE/view?usp=sharing)
