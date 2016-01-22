@@ -2,7 +2,7 @@
 
 16 January 2016 [Team Deliverable #1: Publically Accessible Project Wiki](https://github.com/OriginalTanks/tanks/wiki)
 
-23 January 2016 [Team Deliverable #2: Organization Chart]() - In Progress...
+23 January 2016 [Team Deliverable #2: Organization Chart](https://github.com/OriginalTanks/tanks/wiki/Organization-Chart)
 
 30 January 2016 [Team Deliverable #3: Requirements Document]() - In Progress...
 
