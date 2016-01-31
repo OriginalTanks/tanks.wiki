@@ -4,7 +4,7 @@
 
 23 January 2016 [Team Deliverable #2: Organization Chart](https://github.com/OriginalTanks/tanks/wiki/Organization-Chart)
 
-30 January 2016 [Team Deliverable #3: Requirements Document]() - In Progress...
+30 January 2016 [Team Deliverable #3: Requirements Document](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/deliverables/Specifications%20Document.pdf)
 
 6 February 2016 [Team Deliverable #4: Pert & Gantt Charts]() - In Progress...
 
