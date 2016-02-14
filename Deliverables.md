@@ -8,7 +8,7 @@
 
 6 February 2016 Team Deliverable #4: [Pert Chart](https://github.com/OriginalTanks/tanks/raw/master/Wiki%20Images/deliverables/PERT%20Diagram.pdf) & [Gantt Chart](https://github.com/OriginalTanks/tanks/raw/master/Wiki%20Images/deliverables/Gantt%20Chart.pdf)
 
-13 February 2016 [Team Deliverable #5: Design Document]() - In Progress...
+13 February 2016 [Team Deliverable #5: Design Document](https://github.com/OriginalTanks/tanks/raw/master/Wiki%20Images/deliverables/DesignDocument.pdf)
 
 20 February 2016 [Team Deliverable #6: Test Plan and Specification]() - In Progress...
 
