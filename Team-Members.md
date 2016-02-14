@@ -9,4 +9,3 @@
 * Sean Miller
 * Adrian Foong
 * Nathan Davis
-* Tanner Madsen
