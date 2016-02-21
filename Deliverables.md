@@ -10,7 +10,7 @@
 
 13 February 2016 [Team Deliverable #5: Design Document](https://github.com/OriginalTanks/tanks/raw/master/Wiki%20Images/deliverables/DesignDocument.pdf)
 
-20 February 2016 [Team Deliverable #6: Test Plan and Specification]() - In Progress...
+20 February 2016 [Team Deliverable #6: Test Plan and Specification](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/deliverables/Test.Plan.Specification.pdf)
 
 27 February 2016 [Team Deliverable #7: Code Review Performed]() - In Progress...
 
