@@ -12,6 +12,9 @@ Previous [Pert Chart](https://github.com/OriginalTanks/tanks/raw/1d437315ae6e791
 
 13 February 2016 [Team Deliverable #5: Design Document](https://github.com/OriginalTanks/tanks/raw/master/Wiki%20Images/deliverables/DesignDocument.pdf)
 
+Previous [Design Document]
+(https://github.com/OriginalTanks/tanks/raw/f9f99110e14975f3c7381385f3fbaaf18aeb2a19/Wiki%20Images/deliverables/DesignDocument.pdf)
+
 20 February 2016 [Team Deliverable #6: Test Plan and Specification](https://github.com/OriginalTanks/tanks/blob/master/Wiki%20Images/deliverables/Test.Plan.Specification.pdf)
 
 27 February 2016 [Team Deliverable #7: Code Review Performed]() - In Progress...
